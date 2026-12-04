@@ -1,8 +1,8 @@
 # Langflow Çalışma Projeleri
 
-Langflow’u öğrenirken geliştirdiğim dört uygulama. Temel bir sohbet akışıyla başladım. Sonraki çalışmalarda şirket raporlarını özetleyen bir ajan kurdum, bir SQLite veritabanına doğal dille soru sordum ve yanıtları Telegram’a gönderdim. Son projede ise PDF’den ilgili metin parçalarını bulup bunlara dayanarak cevap veren bir RAG akışı oluşturdum.
+Langflow öğrenme sürecimde geliştirdiğim başlangıç akışları ve geliştirici araçları. Temel bir sohbet akışıyla başladım. Sonraki çalışmalarda şirket raporlarını özetleyen bir ajan kurdum, bir SQLite veritabanına doğal dille soru sordum ve yanıtları Telegram’a gönderdim. Son projede ise PDF’den ilgili metin parçalarını bulup bunlara dayanarak cevap veren bir RAG akışı oluşturdum.
 
-## Akışlar
+## Başlangıç akışları
 
 | Proje | Ne yapıyor? |
 | --- | --- |
@@ -10,6 +10,15 @@ Langflow’u öğrenirken geliştirdiğim dört uygulama. Temel bir sohbet akı�
 | [Şirket Raporu Özetleyici](flows/%C5%9Eirket%20Raporu%20%C3%96zetleyici.json) | Şirket raporundaki satış, kâr ve EBITDA gibi bilgileri tek paragrafta özetler. |
 | [SQL ve Telegram](flows/Mini%20RAG-%20telegram.json) | Doğal dildeki soruyu SQL sorgusuna çevirir, sonucu anlaşılır bir dille yazar ve özel bir bileşenle Telegram’a gönderir. |
 | [PDF RAG](flows/RAG%20Flow.json) | PDF’yi parçalara ayırıp FAISS’te indeksler. Soru geldiğinde ilgili parçaları bulur ve cevap üretmesi için modele verir. |
+
+## Pekiştirme projeleri
+
+- **API Entegrasyon Planlayıcısı** — API dokümantasyonundan örnek istek ve uygulama planı çıkarır.
+- **Gereksinimden Teste** — Ürün kurallarını kabul testlerine dönüştürür ve belirsiz koşulları işaretler.
+- **Sürüm Notu Hazırlayıcı** — Commit kayıtlarından değişiklik ve uyumluluk notları üretir.
+- **CSV Veri Kalitesi Denetçisi** — Python ile veri sorunlarını sayar ve sonuçlardan bir temizlik planı hazırlar.
+
+Akış dosyaları, örnek girdiler ve kurulum adımları [Pekiştirme projeleri](peki%C5%9Ftirme-projeleri/) klasöründe.
 
 ## Langflow’da deneme
 
