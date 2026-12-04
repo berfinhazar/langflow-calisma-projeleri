@@ -17,6 +17,7 @@ Langflow öğrenme sürecimde geliştirdiğim başlangıç akışları ve geliş
 - **Gereksinimden Teste** — Ürün kurallarını kabul testlerine dönüştürür ve belirsiz koşulları işaretler.
 - **Sürüm Notu Hazırlayıcı** — Commit kayıtlarından değişiklik ve uyumluluk notları üretir.
 - **CSV Veri Kalitesi Denetçisi** — Python ile veri sorunlarını sayar ve sonuçlardan bir temizlik planı hazırlar.
+- **Proje Pusulası**, Türkçe proje fikirleri için benzer GitHub depoları bulur ve README’lerine dayanarak onları karşılaştırır.
 
 Akış dosyaları, örnek girdiler ve kurulum adımları [Pekiştirme projeleri](peki%C5%9Ftirme-projeleri/) klasöründe.
 
